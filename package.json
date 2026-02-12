@@ -1,0 +1,25 @@
+{
+  "name": "img-reducer-tool",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "img-reducer-tool": "bin/imgreducer.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "img-reducer-tool": "^1.0.0",
+    "sharp": "^0.34.5"
+  },
+  "description": "CLI tool for optimizing image file sizes while maintaining quality.",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "image",
+    "compress",
+    "cli",
+    "sharp"
+  ],
+  "author": "William Molina",
+  "license": "ISC"
+}
